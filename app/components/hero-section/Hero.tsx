@@ -72,7 +72,7 @@ export default function Hero() {
           animate={{ opacity: 1 }}
           transition={{ duration: 0.1, ease: "easeOut" }}
         >
-          <p className="text-white/60 text-xl smm:text-2xl mb-3 smm:mb-0 lg:text-3xl col-span-6">
+          <p className="text-white text-xl smm:text-2xl mb-3 smm:mb-0 lg:text-3xl col-span-6">
             Hey, there
           </p>
           <motion.div
@@ -93,37 +93,38 @@ export default function Hero() {
           initial={{ opacity: 0 }}
           animate={animateIn1}
         >
-          <p className="text-white/60 inline">I&apos;m </p>
-          <span className="bg-gradient-to-br bg-clip-text text-transparent from-[#7CC0C4] via-[#548FBA] to-[#3C84C7]">
-          your_username
+          <p className="text-white inline">I&apos;m </p>
+          <span className="bg-gradient-to-br bg-clip-text text-transparent from-pink-400 via-pink-200 to-white">
+            Abhishek Tattu
           </span>
-          <p>a DevOps Engineer</p>
+          <p className="text-white">a DevOps Engineer</p>
         </motion.h1>
 
         <motion.p
           initial={{ opacity: 0 }}
           animate={animateIn2}
-          className="text-white/40  text-xl smm:text-2xl lg:text-3xl xl:text-4xl mt-3 smm:mt-6 "
+          className="text-white/90 text-xl smm:text-2xl lg:text-3xl xl:text-4xl mt-3 smm:mt-6 "
         >
           currently focused on scaling infra and reducing the workload.
         </motion.p>
       </div>
 
       {/* IMAGE */}
-      <div data-blobity-tooltip="Soft man">
+      <div data-blobity-tooltip="Abhishek Tattu" className="card-3d-wrapper">
         <motion.div
           ref={imgRef}
           style={{ rotate }}
-          className="h-image flex items-center w-[310px] h-[380px] xl:w-[390px] xl:h-[470px] justify-center relative"
+          className="card-3d-inner flex items-center w-[280px] h-[380px] xl:w-[350px] xl:h-[470px] justify-center relative shadow-[0_0_40px_rgba(244,114,182,0.3)] transition-all hover:shadow-[0_0_60px_rgba(244,114,182,0.6)] rounded-3xl overflow-hidden glass-pane"
           initial={{ opacity: 0 }}
           animate={animateIn1}
         >
           <Image
-            src="/image.png"
+            src="/abhi.jpg"
             priority
             fill
-            alt="Ade's picture"
-            className="bg-image-radial px-10 pt-20"
+            alt="Abhishek Tattu"
+            className="object-cover"
+            sizes="(max-width: 768px ) 100vw , 300px "
           />
         </motion.div>
       </div>

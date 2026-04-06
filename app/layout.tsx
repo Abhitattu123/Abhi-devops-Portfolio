@@ -10,7 +10,7 @@ import { ViewProvider } from "@/contexts/ViewContext";
 const kumbhSans = Kumbh_Sans({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: "Your_name — DevOps Engineer",
+  title: "Abhishek Tattu — DevOps Engineer",
   description:
     "A DevOps Engineer passionate about crafting next-gen software. I drive growth by crafting user experiences that blend aesthetics with functionality through my design and development skills. I thrive on turning ideas into seamless digital solutions.",
   keywords: [
@@ -30,23 +30,23 @@ export const metadata: Metadata = {
     "portfolio",
   ],
   openGraph: {
-    title: "Your_name — DevOps Engineer",
+    title: "Abhishek Tattu — DevOps Engineer",
     description:
       "DevOps Engineer at Bluechip Technologies, passionate about crafting next-gen software. I drive growth by crafting user experiences that blend aesthetics with functionality through my design and development skills. I thrive on turning ideas into seamless digital solutions.",
-    url: "https://www.your_name.me",
-    siteName: "www.your_name.me",
+    url: "https://www.abhishektattu.me",
+    siteName: "www.abhishektattu.me",
     images: [
       {
         url: "https://i.ibb.co/FKMqc28/adeola-badero.png",
         width: 1200,
         height: 630,
-        alt: "Your_name — DevOps Engineer",
+        alt: "Abhishek Tattu — DevOps Engineer",
       },
       {
         url: "https://i.ibb.co/Y8hBTR4/ade-800.png",
         width: 800,
         height: 800,
-        alt: "Your_name — DevOps Engineer",
+        alt: "Abhishek Tattu — DevOps Engineer",
       },
     ],
     locale: "en-US",
@@ -54,10 +54,10 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Your_name — DevOps Engineer",
+    title: "Abhishek Tattu — DevOps Engineer",
     description:
       "DevOps Engineer at Bluechip Technologies, passionate about crafting next-gen software. I drive growth by crafting user experiences that blend aesthetics with functionality through my design and development skills. I thrive on turning ideas into seamless digital solutions.",
-    creator: "@iemafzalhassan",
+    creator: "@abhishektattu",
     images: ["https://i.ibb.co/FKMqc28/adeola-badero.png"],
   },
   robots: {

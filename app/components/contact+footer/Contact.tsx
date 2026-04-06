@@ -99,7 +99,7 @@ export default function Contact() {
               : "perspective(300px) rotateY(-360deg)"
           }`,
         }}
-        className={`overflow-y-hidden card mt-12 sm:mt-16 md:mt-[100px] px-6 py-4 md:py-10 lg:py-12 flex flex-col lg:items-center lg:flex-row justify-between rounded-2xl bg-gradient-to-r from-[#d9d9d91f] to-[#7373731f]`}
+        className={`overflow-y-hidden card mt-12 sm:mt-16 md:mt-[100px] px-6 py-4 md:py-10 lg:py-12 flex flex-col lg:items-center lg:flex-row justify-between rounded-2xl glass-pane glass-pane-hover`}
       >
         {!formDisplay ? (
           <div
@@ -117,6 +117,10 @@ export default function Contact() {
               >
                 CONNECT WITH ME ?
               </AnimatedTitle>
+              <div className="mt-4 mb-2 sm:mt-6 text-white/60 text-base md:text-lg flex flex-col gap-2">
+                <p>Email: <a href="mailto:abhishektattu82@gmail.com" className="hover:text-white transition-colors underline">abhishektattu82@gmail.com</a></p>
+                <p>Phone: <a href="tel:+919321740992" className="hover:text-white transition-colors underline">+91 9321740992</a></p>
+              </div>
               <Link href="#footer" data-no-blobity>
                 <span
                   data-blobity
@@ -252,7 +256,7 @@ export default function Contact() {
                     )}
                   </div>
                   <button
-                    className={`rounded-md bg-gradient-to-r from-[#d9d9d91f] to-[#7373731f] py-3 px-5 ${syne.className} font-bold uppercase mt-4`}
+                    className={`rounded-md glass-pane py-3 px-5 hover:bg-white/10 ${syne.className} font-bold uppercase mt-4 transition-all duration-300 hover:shadow-[0_0_30px_rgba(124,192,196,0.3)] shadow-[0_0_15px_rgba(124,192,196,0.1)]`}
                   >
                     Send
                   </button>

@@ -56,11 +56,10 @@ export default function AnimatedTitle({
   };
 
   return (
-    <h2 role="heading" className={className}>
+    <h2 role="heading" className={className} ref={ref}>
       {children.split(" ").map((word, index) => {
         return (
           <motion.span
-            ref={ref}
             aria-hidden="true"
             key={index}
             initial="hidden"

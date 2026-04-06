@@ -57,14 +57,14 @@ export default function Header() {
           <div className="gap-5 text-xl hidden sm:flex">
             <Link
               target="_blank"
-              href="https://linkedin.com/in/your_username"
+              href="https://linkedin.com/in/abhishektattu"
             >
               <Icon icon="hugeicons:linkedin-01" />
             </Link>
-            <Link target="_blank" href="https://github.com/your_username">
+            <Link target="_blank" href="https://github.com/abhishektattu">
               <Icon icon="hugeicons:github" />
             </Link>
-            <Link target="_blank" href="https://x.com/your_username">
+            <Link target="_blank" href="https://x.com/abhishektattu">
               <Icon icon="akar-icons:x-fill" />
             </Link>
           </div>
